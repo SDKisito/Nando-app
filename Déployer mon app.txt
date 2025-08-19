@@ -185,3 +185,8 @@ npm install
 
 A lancer demain
 npx expo start --web --clear
+
+
+25/07/2025
+npm install @expo/metro-config
+npm run build:web

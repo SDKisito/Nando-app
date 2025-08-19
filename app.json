@@ -1,44 +1,46 @@
 {
   "expo": {
     "name": "Nando",
-    "slug": "nando",
+    "slug": "nando-app",
     "version": "1.0.0",
-    "platforms": ["ios", "android", "web"], 
     "orientation": "portrait",
-    "icon": "./src/assets/images/icon.png",
+    "icon": "./assets/images/icon.png",
+    "userInterfaceStyle": "light",
     "splash": {
-      "image": "./src/assets/images/splash.png",
+      "image": "./assets/images/splash.png",
       "resizeMode": "contain",
-      "backgroundColor": "#FF4500"
+      "backgroundColor": "#ffffff"
     },
-    "assetBundlePatterns": ["**/*"],
-    "ios": {
-      "supportsTablet": true,
-      "bundleIdentifier": "com.nandoit.nando"
-    },
-    "android": {
-      "adaptiveIcon": {
-        "foregroundImage": "./src/assets/images/adaptive-icon.png",
-        "backgroundColor": "#FF4500"
-      },
-      "package": "com.nandoit.nando"
-    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
     "web": {
-      "favicon": "./src/assets/images/favicon.png",
-      "bundler": "webpack",
-      "build": {
-        "mimeTypes": {
-          ".wasm": "application/wasm"
-        }
-      }
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
     },
     "plugins": [
-      [
-        "expo-router",
-        {
-          "origin": "https://nando-app.netlify.app"
-        }
-      ]
-    ]
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "android": {
+      "package": "com.salioudiedhiou.nandoapp"
+    },
+    "ios": {
+      "bundleIdentifier": "com.salioudiedhiou.nandoapp"
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "6bb283fb-1a3d-4660-848c-86dc2f2651bd"
+      }
+    }
   }
 }

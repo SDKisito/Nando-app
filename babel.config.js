@@ -20,7 +20,6 @@ module.exports = function (api) {
           },
         },
       ],
-
       [
         'module:react-native-dotenv',
         {
@@ -33,8 +32,6 @@ module.exports = function (api) {
           verbose: false,
         },
       ],
-
-      // ⚠️ Ce plugin doit être en **dernier**, seul dans la liste
       'react-native-worklets/plugin',
     ],
   };
